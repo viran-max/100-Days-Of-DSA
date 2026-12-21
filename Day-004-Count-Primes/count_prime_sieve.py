@@ -1,7 +1,6 @@
 def count_primes_sieve(n: int) -> int:
     if n < 3:
         return 0
-
     is_prime = [True] * n
     is_prime[0] = False
     is_prime[1] = False
